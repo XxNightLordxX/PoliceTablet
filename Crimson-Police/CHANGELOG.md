@@ -7,6 +7,8 @@ check in game after an update is in `docs/IN_GAME_CHECKLIST.md`.
 
 The first version for sale.
 
+- **Debug ships off** (`Config.Debug = false`): the console shows start-up lines, warnings and errors only. Turn it
+  on in `config/config.lua` or Admin UI -> Settings only to look into a problem.
 - **Works on any Qbox city.** Dispatch, ambulance, banking and police scripts are optional and found by themselves
   (`Config.Integrations`: sc-dispatch or ps-dispatch, sc-ambulance or qbx_ambulancejob, Renewed-Banking, sc-police or
   qbx_policejob); a feature that needs a missing script turns itself off and says why.

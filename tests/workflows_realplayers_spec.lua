@@ -171,7 +171,7 @@ end
 do
     H.eq(Config.Database.enabled, W.ON_DB,
         W.ON_DB and 'database on (MariaDB)' or 'shipped: database off (the saves folder)')
-    H.eq(Config.Debug, true, 'shipped: Debug on')
+    H.eq(Config.Debug, false, 'shipped: Debug off')
     H.eq(Config.RealPlayers.liveCrime.enabled, false, 'shipped: live crimes off')
     H.eq(Config.RealPlayers.volunteer.enabled, false, 'shipped: volunteers off')
     H.eq(Config.RealPlayers.criminalTablet.enabled, false, 'shipped: the criminal tablet off')

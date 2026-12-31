@@ -628,7 +628,7 @@ for path in money:gmatch('\'([%w_%.]+)\'') do
     H.eq(Node(Cfg, path), false, 'the money tool Config.' .. path .. ' ships off')
     H.ok(Has(moneyPart, '`Config.' .. path .. '`'), 'README 5.2 lists the money tool Config.' .. path)
 end
-H.eq(Cfg.Debug, true, 'Debug ships on, as 5.2 says')
+H.eq(Cfg.Debug, false, 'Debug ships off, as 5.2 says')
 H.eq(Cfg.Database.enabled, false, 'the database ships off, as 5.2 says')
 H.eq(Cfg.Builder.requireTestToPublish, false, 'testing is never required, as 5.2 says')
 H.ok(Has(ships, '`Config.Builder.requireTestToPublish = false`'), 'README 5.2 says testing is never required')

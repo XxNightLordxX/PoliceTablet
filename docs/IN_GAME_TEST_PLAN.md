@@ -7,7 +7,7 @@ you do and, after the arrow, what you should see. When a line does not match, lo
 
 ## Before you start (5 minutes)
 
-- A **test server**, not the live one, on the shipped `config/config.lua` (Debug on, database off, so everything is
+- A **test server**, not the live one, on the shipped `config/config.lua` (Debug off, database off, so everything is
   saved in the `saves` folder), with your normal scripts running.
 - One **admin** account (a Qbox admin while `Config.QboxAdmins = true`, or a player with the `crimsonpolice.admin` ace), two **officers** on duty (one SAST, one FIB is best) and one
   **supervisor** (a grade at or above the department's `supervisorGrade`). One person with two characters works too,
