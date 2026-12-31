@@ -242,8 +242,8 @@ result. On a good install the console shows lines like these (the order can diff
 - The `applied migration` lines only show on the first start and after an update. A migration is Crimson-Police
   creating or upgrading its own tables.
 - The number of checks on the last line depends on your setup.
-- The copy you downloaded has `Config.Debug = true`, so you also see many extra `[crimson-police:` lines. They are
-  normal while you test ([5.1](#51-the-two-switches-at-the-top-debug-and-storage) says when to turn it off).
+- The copy you downloaded has `Config.Debug = false`, so you see no extra `[crimson-police:` debug lines
+  ([5.1](#51-the-two-switches-at-the-top-debug-and-storage) says when to turn it on).
 
 **If something needs fixing**, you see yellow or red lines instead, one per problem, each with the fix. Then the
 last line reads:
@@ -491,7 +491,7 @@ These are always admin only. Setting one of them to `true` in `Config.Permission
 The top of `config/config.lua` has two switches. **In the copy you downloaded, both are set like this:**
 
 ```lua
-Config.Debug = true              -- true = each module prints tagged debug lines
+Config.Debug = false             -- true = each module prints tagged debug lines (warnings and errors always print)
 
 Config.Database = {
     enabled = false,
@@ -505,9 +505,9 @@ Config.Database = {
 }
 ```
 
-- **Debug is on for testing.** `Config.Debug = true` prints many extra `[crimson-police:…]` lines in the console.
-  Leave it on while you set up and test: the extra lines help when something goes wrong. **Before go-live**, set
-  `Config.Debug = false` and restart Crimson-Police for a quiet console.
+- **Debug is off.** `Config.Debug = false` keeps the console quiet: warnings and errors still print. To look into
+  a problem, set `Config.Debug = true` and restart Crimson-Police: each module then prints its own
+  `[crimson-police:…]` lines. Set it back to `false` when you are done.
 - **The database is off.** `Config.Database.enabled = false` saves everything as files in `Crimson-Police/saves`, with
   no database tables. Nothing to set up. Section [guide 3.5](docs/OWNER_GUIDE.md#35-database-off-the-saves-folder)
   explains the folder.
@@ -529,9 +529,9 @@ money, no item rewards. Every switch below is one setting: turn it on
 in game in Admin UI → **Settings** → **Features** (at once, audited; **Reset** puts the `config.lua` value
 back), or in `config/config.lua` (then restart Crimson-Police).
 
-The two switches at the top ([5.1](#51-the-two-switches-at-the-top-debug-and-storage)) ship for testing:
-`Config.Debug = true` (extra console lines; set `false` before go-live) and `Config.Database.enabled = false`
-(data in the `saves/` folder). Testing a mission is never required: `Config.Builder.requireTestToPublish = false`.
+The two switches at the top ([5.1](#51-the-two-switches-at-the-top-debug-and-storage)) ship off:
+`Config.Debug = false` (no extra console lines; turn it on only to look into a problem) and
+`Config.Database.enabled = false` (data in the `saves/` folder). Testing a mission is never required: `Config.Builder.requireTestToPublish = false`.
 
 **Ships off** (the Features tab shows them as Off):
 

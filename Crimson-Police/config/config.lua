@@ -33,7 +33,7 @@ Config = {}
 -- and supervisor grades.
 -- ############################################################################
 
-Config.Debug = true              -- true = each module prints tagged debug lines
+Config.Debug = false             -- true = each module prints tagged debug lines (warnings and errors always print)
 Config.Locale = 'en'             -- the language of every text: 'en' (English) only
 
 -- ============================================================================

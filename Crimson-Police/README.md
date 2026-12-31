@@ -47,8 +47,8 @@ and `ox_inventory`. There is no SQL to import. Dispatch, ambulance, banking and 
 
 Two switches at the top of `config/config.lua`, as shipped:
 
-- `Config.Debug = true`: debug is on for testing, so the console shows many extra lines. Before go-live, set it
-  to `false` and restart Crimson-Police.
+- `Config.Debug = false`: debug is off, so the console shows only start-up lines, warnings and errors. To look into
+  a problem, set it to `true` and restart Crimson-Police; set it back to `false` when you are done.
 - `Config.Database.enabled = false`: the database is off, so all data is saved as files in the `saves/` folder.
   Nothing to set up. To use your MySQL/MariaDB database instead, set it to `true` and restart Crimson-Police: it
   makes its own tables through oxmysql (the same `set mysql_connection_string` line Qbox already uses). If the
